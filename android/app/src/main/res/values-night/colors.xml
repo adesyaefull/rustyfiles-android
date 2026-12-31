@@ -1,0 +1,20 @@
+<resources>
+    <color name="rusty_orange">#60CDFF</color>
+    <color name="rusty_orange_light">#16FFFFFF</color>
+    <color name="app_background">#FF202020</color>
+    <color name="glass_surface">#38141414</color>
+    <color name="glass_bar">#8C2C2C2C</color>
+    <color name="card_background">#8C2C2C2C</color>
+    <color name="dialog_background">#8C2C2C2C</color>
+    <color name="glass_border">#14FFFFFF</color>
+    <color name="category_folder">#F2B33D</color>
+    <color name="category_document">#0A84FF</color>
+    <color name="category_image">#AF52DE</color>
+    <color name="category_audio">#FF9F0A</color>
+    <color name="category_video">#FF375F</color>
+    <color name="category_archive">#A2845E</color>
+    <color name="selected_tab_fill">#16FFFFFF</color>
+    <color name="selected_tab_border">#33FFFFFF</color>
+    <color name="primary_text">#F0FFFFFF</color>
+    <color name="secondary_text">#B3FFFFFF</color>
+</resources>

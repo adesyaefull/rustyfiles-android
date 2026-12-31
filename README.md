@@ -1,3 +1,49 @@
+# RustyFiles for Android
+
+This repository includes a standalone native Android companion to
+[RustyFiles](https://github.com/gelenmedya/rustyfiles), developed by
+[Adesyaefull](https://github.com/adesyaefull). It is not a binary port of the desktop GPUI
+interface. The complete Android source and build instructions are in [`android/`](android/README.md).
+
+[Download APKs and release notes](https://github.com/adesyaefull/rustyfiles-android/releases) ·
+[Android source](android/) ·
+[Original RustyFiles project](https://github.com/gelenmedya/rustyfiles)
+
+## Android features
+
+- File browsing across internal and detected removable storage, tabs, list/details/grid views,
+  sorting, search, and native copy, move, paste, rename, delete, share, and bookmark actions.
+- Separate folder and file bookmarks; Home categories, Recent Files, and cross-storage search.
+- Storage overview and an interactive Disk Map that drills into folder trees and shows their sizes.
+- Native image, PDF, video, and text previews; edit and save regular text files up to 4 MB.
+- Office-document text previews and archive browsing/extraction for ZIP, RAR, 7z, TAR variants,
+  gzip, xz, zstd, bzip2, and ISO.
+- Native music playback with artwork and metadata, seek, volume, speed, repeat, shuffle, and
+  next/previous controls. A foreground service keeps audio playing in the background; the
+  notification provides pause/resume controls.
+- Android permissions stay user-controlled. Shared-storage restrictions and current format limits
+  are documented in the [Android guide](android/README.md).
+
+## Android screenshots
+
+<p>
+  <img alt="Audio category in RustyFiles Android" src="android/screenshots/audio-category.png" width="49%">
+  <img alt="Native music player in RustyFiles Android" src="android/screenshots/music-player.png" width="49%">
+</p>
+<p align="center">
+  <img alt="Background music notification with pause control" src="android/screenshots/background-notification.png" width="70%">
+</p>
+
+## Build the Android app
+
+Open the [`android/`](android/) project and follow its [build guide](android/README.md). It documents
+the JDK, Gradle, Android SDK/NDK, Rust target, and APK output path. The Android port's complete
+feature list and known limitations are maintained in that guide.
+
+---
+
+## Original RustyFiles project README and credits
+
 <p align="center">
   <b>English</b> ·
   <a href="docs/readme/README.zh-CN.md">简体中文</a> ·
