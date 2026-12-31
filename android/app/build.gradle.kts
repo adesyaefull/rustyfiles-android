@@ -7,12 +7,42 @@ android {
     compileSdk = 35
     ndkVersion = "29.0.14206865"
 
+    val releaseStoreFile = System.getenv("RUSTYFILES_ANDROID_KEYSTORE")
+    val releaseStorePassword = System.getenv("RUSTYFILES_ANDROID_STORE_PASSWORD")
+    val releaseKeyAlias = System.getenv("RUSTYFILES_ANDROID_KEY_ALIAS")
+    val releaseKeyPassword = System.getenv("RUSTYFILES_ANDROID_KEY_PASSWORD")
+    val releaseSigningConfigured = listOf(
+        releaseStoreFile,
+        releaseStorePassword,
+        releaseKeyAlias,
+        releaseKeyPassword
+    ).all { !it.isNullOrBlank() }
+
     defaultConfig {
         applicationId = "com.gelenmedya.rustyfiles.android"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
         versionName = "0.1.0"
+    }
+
+    signingConfigs {
+        if (releaseSigningConfigured) {
+            create("release") {
+                storeFile = file(requireNotNull(releaseStoreFile))
+                storePassword = requireNotNull(releaseStorePassword)
+                keyAlias = requireNotNull(releaseKeyAlias)
+                keyPassword = requireNotNull(releaseKeyPassword)
+            }
+        }
+    }
+
+    buildTypes {
+        getByName("release") {
+            if (releaseSigningConfigured) {
+                signingConfig = signingConfigs.getByName("release")
+            }
+        }
     }
 }
 

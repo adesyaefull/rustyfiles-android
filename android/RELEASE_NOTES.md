@@ -65,7 +65,9 @@ repository history, and credits are preserved.
 
 ## Requirements and limitations
 
-- The APK is packaged for `arm64-v8a` only and is debug-signed, not production-signed.
+- The APK is packaged for `arm64-v8a` only and uses the release build variant with a dedicated
+  app-signing key. Users who installed the earlier debug-signed APK must uninstall it before
+  installing this one; uninstalling removes app-local settings and data.
 - Background playback notifications require Android's notification permission; Android asks the
   user when music playback is first opened. Playback itself remains user-controlled.
 - Android 11+ grants all-files access through the app-specific Settings page; the app does not
@@ -78,15 +80,16 @@ repository history, and credits are preserved.
 ## Build and verification
 
 See the [Android guide and screenshot gallery](https://github.com/adesyaefull/rustyfiles-android/blob/main/android/README.md).
-The APK was compiled, aligned, signature-verified, and installed over USB. On a POCO running
-Android 17 (API 37), MP3 playback, background continuation after Home, and pause/resume from the
-notification were tested. This device check does not imply that every listed feature was retested
-on that device.
+The release APK was compiled, aligned, and signature-verified. It was not installed over the
+existing debug-signed app because Android requires uninstalling the old app before changing its
+signing certificate. On a POCO running Android 17 (API 37), MP3 playback, background continuation
+after Home, and pause/resume from the notification were tested in the earlier debug build. This
+device check does not imply that every listed feature was retested on that device.
 
 APK SHA-256:
 
 ```text
-777917BE10CCD1E5930CCABB614FA74B64277EED67F57320536422C62F22FC01
+CCF8DD00FA01A39011065E777355D425B629B9756D97D533481848BA6708C569
 ```
 
 ## Credits

@@ -185,9 +185,16 @@ Install JDK 17, Gradle 8.9, Android SDK Platform 35, Android NDK 29, and Rust st
 install the Visual C++ build tools needed by Rust build scripts. Set `JAVA_HOME` to JDK 17 and
 `ANDROID_HOME` (or `ANDROID_SDK_ROOT`) to the SDK directory. From this `android` directory run
 `gradle :app:assembleDebug`; Gradle builds the Rust JNI archive library for arm64 before packaging.
-The generated APK is at
-`app/build/outputs/apk/debug/app-debug.apk`. Android Studio can also open this directory after its
-Gradle installation is configured to use JDK 17.
+The generated debug APK is at `app/build/outputs/apk/debug/app-debug.apk`.
+
+For a signed release build, set `RUSTYFILES_ANDROID_KEYSTORE`,
+`RUSTYFILES_ANDROID_STORE_PASSWORD`, `RUSTYFILES_ANDROID_KEY_ALIAS`, and
+`RUSTYFILES_ANDROID_KEY_PASSWORD` in the build environment, then run
+`gradle :app:assembleRelease`. The release APK is at
+`app/build/outputs/apk/release/app-release.apk`. The release variant remains unsigned unless all
+four signing variables are set. Keep the keystore and its passwords outside source control.
+Android Studio can also open this directory after its Gradle installation is configured to use
+JDK 17.
 
 The first launch asks the user to grant storage access. If declined, use the storage-access button
 in the app to open Android Settings and grant it later.
