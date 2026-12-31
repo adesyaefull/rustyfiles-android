@@ -4,18 +4,40 @@ The desktop application uses GPUI, whose platform backend in this repository doe
 Android. This standalone native Android app is a mobile implementation rather than a binary port of the
 desktop interface.
 
+## Screenshots (13)
+
 <p>
-  <img alt="Audio category in RustyFiles Android" src="screenshots/audio-category.png" width="49%">
-  <img alt="Native music player in RustyFiles Android" src="screenshots/music-player.png" width="49%">
+  <img alt="Home with Storage Overview, categories, and Recent Files" src="screenshots/home-storage-overview.jpg" width="32%">
+  <img alt="Disk Map with folder blocks, totals, and drill-down list" src="screenshots/disk-map.jpg" width="32%">
+  <img alt="Storage browser with search, filters, and file list" src="screenshots/storage-browser.jpg" width="32%">
+</p>
+<p>
+  <img alt="Archive preview with contents and extraction actions" src="screenshots/archive-preview.jpg" width="32%">
+  <img alt="Bookmarked files in a separate scrollable screen" src="screenshots/bookmarked-files.jpg" width="32%">
+  <img alt="Recent Files list with file types and dates" src="screenshots/recent-files.jpg" width="32%">
+</p>
+<p>
+  <img alt="Music player seek, playback, volume, speed, and track controls" src="screenshots/music-player-controls.jpg" width="32%">
+  <img alt="Native video preview screen" src="screenshots/video-preview.jpg" width="32%">
+  <img alt="Native image viewer with metadata and actions" src="screenshots/image-viewer.jpg" width="32%">
+</p>
+<p>
+  <img alt="Home Audio category" src="screenshots/audio-category.png" width="32%">
+  <img alt="Native music player" src="screenshots/music-player.png" width="32%">
+  <img alt="HyperGlass, solid-color, and image background settings" src="screenshots/app-background-settings.jpg" width="32%">
 </p>
 <p align="center">
-  <img alt="Background music notification with pause control" src="screenshots/background-notification.png" width="70%">
+  <img alt="Background playback notification with pause and resume controls" src="screenshots/background-notification.png" width="49%">
 </p>
 
-Download published builds from the
+Download the latest build from the
 [RustyFiles Android releases page](https://github.com/adesyaefull/rustyfiles-android/releases).
 
-It currently supports Android all-files access, tabs for internal and detected removable storage,
+## Feature details
+
+### Storage browsing, search, and file actions
+
+The app supports Android all-files access, tabs for internal and detected removable storage,
 additional tabs, folder-scoped search, Home search, and an optional all-storage search scope in
 Storage (up to 5,000 displayed matches). Storage search supports voice input when a speech
 recognizer is installed. The app also provides list/details/grid views, sorting,
@@ -26,6 +48,9 @@ recognized text formats open in RustyFiles' native viewer from the browser, Rece
 members. Regular text files up to 4 MB can be edited and saved in-app; larger files and archive
 members remain preview-only, with the first 4 MB shown where applicable. Saves preserve recognized
 BOM-based encodings and replace the file only if it has not changed since opening.
+
+### Images, videos, documents, and APKs
+
 Raster images including PNG,
 PDF files, and common video containers such as MP4, MKV, MOV, and WebM open in RustyFiles' native
 viewer. The video player can switch to immersive landscape fullscreen; available codecs depend on
@@ -34,6 +59,8 @@ ODS, and ODP have an in-app
 plain-text content preview; other document types use a compatible installed Android viewer when
 available. APK taps request Android's per-app unknown-source permission when needed,
 then hand the package to the system installer for its normal confirmation and permission review.
+
+### Archive browsing, extraction, and ZIP creation
 
 ZIP archives keep the Android-native browser and extraction flow, including safe-path checks,
 keep/replace/skip collision choices, and cancellable progress. The desktop Rust archive engine is
@@ -52,10 +79,14 @@ visible rows to keep large folders responsive. Opening files in RustyFiles uses
 its native preview/details; the explicit "Open with" action hands a file to another installed app.
 Selected items have floating Copy/Move/Paste shortcuts in addition to the existing action bars.
 
+### Permissions and shared-storage behavior
+
 On Android 11 and newer, all-files access is a special permission granted from Android Settings;
 the app opens the per-app access page and does not bypass the user's choice. Android still restricts
 some protected locations, such as `Android/data` and `Android/obb`. Older Android versions use the
 normal storage permission dialog.
+
+### Interface, settings, and navigation
 
 The interface uses the RustyFiles Fluent palette in both system light and dark modes: neutral
 translucent surfaces, subtle borders and selection fills, and the source palette's default accent
@@ -108,6 +139,9 @@ The `F84D-1584` storage volume is identified as OTG and uses a USB-storage icon.
 Home categories, recent items, file rows, and archive members use full-colour type icons based on
 the supplied reference. The launcher icon uses the official RustyFiles asset
 `crates/rf-app/assets/rustyfiles.png` from the upstream MIT-licensed repository.
+
+### File actions and media players
+
 Every file type can be bookmarked or shared from its file actions; Recent Files also supports
 long-press actions, including opening the item's original containing folder. Audio files open in a
 native music player with embedded artwork, track metadata, seek, volume, speed, repeat, shuffle,
@@ -116,6 +150,9 @@ pause/resume controls. Closing the player stops playback. The image viewer provi
 file view, plus share, bookmark, details, and more actions and a metadata panel. During image
 navigation, the current preview remains visible until the next image is ready, avoiding a flash of
 the app background.
+
+### Background appearance
+
 The desktop HyperGlass
 renderer is a Windows
 D3D11/DirectComposition effect (including refraction and frost), so it cannot run on Android;
@@ -123,6 +160,8 @@ Android 12+ uses the platform blur-behind effect as its closest equivalent, whil
 retain the source-matched translucent tint without blur. Settings lets the user choose a solid
 background color (including AMOLED black) or a persisted, subtly dimmed image from the system
 image picker, and restore the default HyperGlass background at any time.
+
+### Permissions and unsupported features
 
 General home-wide search only covers storage exposed to the app and displays at most 5,000 matches;
 Android may deny particular folders. Firmware-specific payloads and images (`payload.bin`, sparse

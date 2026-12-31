@@ -9,29 +9,69 @@ interface. The complete Android source and build instructions are in [`android/`
 [Android source](android/) ·
 [Original RustyFiles project](https://github.com/gelenmedya/rustyfiles)
 
-## Android features
+## Android feature overview
 
-- File browsing across internal and detected removable storage, tabs, list/details/grid views,
-  sorting, search, and native copy, move, paste, rename, delete, share, and bookmark actions.
-- Separate folder and file bookmarks; Home categories, Recent Files, and cross-storage search.
-- Storage overview and an interactive Disk Map that drills into folder trees and shows their sizes.
-- Native image, PDF, video, and text previews; edit and save regular text files up to 4 MB.
-- Office-document text previews and archive browsing/extraction for ZIP, RAR, 7z, TAR variants,
-  gzip, xz, zstd, bzip2, and ISO.
-- Native music playback with artwork and metadata, seek, volume, speed, repeat, shuffle, and
-  next/previous controls. A foreground service keeps audio playing in the background; the
-  notification provides pause/resume controls.
-- Android permissions stay user-controlled. Shared-storage restrictions and current format limits
-  are documented in the [Android guide](android/README.md).
+### Home, storage, and navigation
 
-## Android screenshots
+- Home shows storage capacity, six file categories (Downloads, Documents, Images, Audio, Videos,
+  and Archives), and a scrollable Recent Files list.
+- Storage browses internal storage and detected removable volumes, including OTG. Open multiple
+  tabs and switch among list, details, and grid layouts.
+- Sort and filter files; use folder-scoped search, optional all-storage search, or voice input when
+  Android has a speech recognizer. Search results are limited to 5,000 where noted in the guide.
+- Create folders; open or open-with files; rename, copy, move, paste, delete, share, copy paths,
+  and bookmark files or folders. Folder and file bookmarks have separate screens.
+- Disk Map measures readable folders in the background and drills into a proportional folder map,
+  showing sizes, item counts, breadcrumbs, and inaccessible-folder notices.
+
+### Previews, editing, archives, and media
+
+- Preview common images, PDFs, videos, office-document text, regular text files, and supported
+  archive members inside the app. Edit and save regular text files up to 4 MB.
+- Browse and extract ZIP, RAR, 7z, TAR variants, gzip, xz, zstd, bzip2, and ISO archives. Create
+  ZIP archives from selected files and folders.
+- Play audio in the native player with metadata, artwork, seek, volume, speed, repeat, shuffle,
+  and track navigation. A foreground service keeps playback running in the background and exposes
+  notification controls.
+- Play supported videos with landscape fullscreen, and browse images with previous/next navigation,
+  details, sharing, and bookmarks.
+
+### Appearance, responsiveness, and permissions
+
+- The interface follows system light/dark mode and uses the RustyFiles glass palette. Choose a
+  solid app background (including AMOLED black), a system-picked image, or the default background.
+- File transfers, scans, and Disk Map measurement run away from the interface thread; large storage
+  lists recycle visible rows.
+- Android permissions remain system-controlled. All-files access opens Android Settings, and the
+  OS may still block protected app directories.
+
+For file-by-file behavior, supported formats, build requirements, and limitations, see the
+[detailed Android guide](android/README.md).
+
+## Android screenshots (13)
 
 <p>
-  <img alt="Audio category in RustyFiles Android" src="android/screenshots/audio-category.png" width="49%">
-  <img alt="Native music player in RustyFiles Android" src="android/screenshots/music-player.png" width="49%">
+  <img alt="Home screen with Storage Overview, categories, and Recent Files" src="android/screenshots/home-storage-overview.jpg" width="32%">
+  <img alt="Disk Map with proportional folder blocks and folder sizes" src="android/screenshots/disk-map.jpg" width="32%">
+  <img alt="Storage browser with volume, search, filters, and file list" src="android/screenshots/storage-browser.jpg" width="32%">
+</p>
+<p>
+  <img alt="Native archive preview with contents and extraction actions" src="android/screenshots/archive-preview.jpg" width="32%">
+  <img alt="Separate bookmarked-files screen" src="android/screenshots/bookmarked-files.jpg" width="32%">
+  <img alt="Recent Files list with file types and dates" src="android/screenshots/recent-files.jpg" width="32%">
+</p>
+<p>
+  <img alt="Music player seek, playback, volume, speed, and track controls" src="android/screenshots/music-player-controls.jpg" width="32%">
+  <img alt="Native video preview screen" src="android/screenshots/video-preview.jpg" width="32%">
+  <img alt="Native image viewer with metadata and actions" src="android/screenshots/image-viewer.jpg" width="32%">
+</p>
+<p>
+  <img alt="Home Audio category" src="android/screenshots/audio-category.png" width="32%">
+  <img alt="Native music player" src="android/screenshots/music-player.png" width="32%">
+  <img alt="App background choices: HyperGlass, solid color, or image" src="android/screenshots/app-background-settings.jpg" width="32%">
 </p>
 <p align="center">
-  <img alt="Background music notification with pause control" src="android/screenshots/background-notification.png" width="70%">
+  <img alt="Background playback notification with pause and resume controls" src="android/screenshots/background-notification.png" width="49%">
 </p>
 
 ## Build the Android app
