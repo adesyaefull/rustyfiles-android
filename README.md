@@ -50,28 +50,31 @@ For file-by-file behavior, supported formats, build requirements, and limitation
 
 ## Android screenshots (13)
 
-<p>
-  <img alt="Home screen with Storage Overview, categories, and Recent Files" src="android/screenshots/home-storage-overview.jpg" width="32%">
-  <img alt="Disk Map with proportional folder blocks and folder sizes" src="android/screenshots/disk-map.jpg" width="32%">
-  <img alt="Storage browser with volume, search, filters, and file list" src="android/screenshots/storage-browser.jpg" width="32%">
-</p>
-<p>
-  <img alt="Native archive preview with contents and extraction actions" src="android/screenshots/archive-preview.jpg" width="32%">
-  <img alt="Separate bookmarked-files screen" src="android/screenshots/bookmarked-files.jpg" width="32%">
-  <img alt="Recent Files list with file types and dates" src="android/screenshots/recent-files.jpg" width="32%">
-</p>
-<p>
-  <img alt="Music player seek, playback, volume, speed, and track controls" src="android/screenshots/music-player-controls.jpg" width="32%">
-  <img alt="Native video preview screen" src="android/screenshots/video-preview.jpg" width="32%">
-  <img alt="Native image viewer with metadata and actions" src="android/screenshots/image-viewer.jpg" width="32%">
-</p>
-<p>
-  <img alt="Home Audio category" src="android/screenshots/audio-category.png" width="32%">
-  <img alt="Native music player" src="android/screenshots/music-player.png" width="32%">
-  <img alt="App background choices: HyperGlass, solid color, or image" src="android/screenshots/app-background-settings.jpg" width="32%">
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="33%"><img alt="Home screen with Storage Overview, categories, and Recent Files" src="android/screenshots/home-storage-overview.jpg" width="100%"><br><sub>Home</sub></td>
+    <td align="center" valign="top" width="33%"><img alt="Disk Map with proportional folder blocks and folder sizes" src="android/screenshots/disk-map.jpg" width="100%"><br><sub>Disk Map</sub></td>
+    <td align="center" valign="top" width="33%"><img alt="Storage browser with volume, search, filters, and file list" src="android/screenshots/storage-browser.jpg" width="100%"><br><sub>Storage browser</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><img alt="Native archive preview with contents and extraction actions" src="android/screenshots/archive-preview.jpg" width="100%"><br><sub>Archive preview</sub></td>
+    <td align="center" valign="top" width="33%"><img alt="Separate bookmarked-files screen" src="android/screenshots/bookmarked-files.jpg" width="100%"><br><sub>Bookmarked files</sub></td>
+    <td align="center" valign="top" width="33%"><img alt="Recent Files list with file types and dates" src="android/screenshots/recent-files.jpg" width="100%"><br><sub>Recent files</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><img alt="Music player seek, playback, volume, speed, and track controls" src="android/screenshots/music-player-controls.jpg" width="100%"><br><sub>Music player</sub></td>
+    <td align="center" valign="top" width="33%"><img alt="Native video preview screen" src="android/screenshots/video-preview.jpg" width="100%"><br><sub>Video preview</sub></td>
+    <td align="center" valign="top" width="33%"><img alt="Native image viewer with metadata and actions" src="android/screenshots/image-viewer.jpg" width="100%"><br><sub>Image viewer</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><img alt="Home Audio category" src="android/screenshots/audio-category.png" width="100%"><br><sub>Audio category</sub></td>
+    <td align="center" valign="top" width="33%"><img alt="Native music player" src="android/screenshots/music-player.png" width="100%"><br><sub>Now playing</sub></td>
+    <td align="center" valign="top" width="33%"><img alt="App background choices: HyperGlass, solid color, or image" src="android/screenshots/app-background-settings.jpg" width="100%"><br><sub>Background settings</sub></td>
+  </tr>
+</table>
 <p align="center">
-  <img alt="Background playback notification with pause and resume controls" src="android/screenshots/background-notification.png" width="49%">
+  <img alt="Background playback notification with pause and resume controls" src="android/screenshots/background-notification.png" width="66%"><br>
+  <sub>Background playback notification</sub>
 </p>
 
 ## Build the Android app

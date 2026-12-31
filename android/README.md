@@ -6,28 +6,31 @@ desktop interface.
 
 ## Screenshots (13)
 
-<p>
-  <img alt="Home with Storage Overview, categories, and Recent Files" src="screenshots/home-storage-overview.jpg" width="32%">
-  <img alt="Disk Map with folder blocks, totals, and drill-down list" src="screenshots/disk-map.jpg" width="32%">
-  <img alt="Storage browser with search, filters, and file list" src="screenshots/storage-browser.jpg" width="32%">
-</p>
-<p>
-  <img alt="Archive preview with contents and extraction actions" src="screenshots/archive-preview.jpg" width="32%">
-  <img alt="Bookmarked files in a separate scrollable screen" src="screenshots/bookmarked-files.jpg" width="32%">
-  <img alt="Recent Files list with file types and dates" src="screenshots/recent-files.jpg" width="32%">
-</p>
-<p>
-  <img alt="Music player seek, playback, volume, speed, and track controls" src="screenshots/music-player-controls.jpg" width="32%">
-  <img alt="Native video preview screen" src="screenshots/video-preview.jpg" width="32%">
-  <img alt="Native image viewer with metadata and actions" src="screenshots/image-viewer.jpg" width="32%">
-</p>
-<p>
-  <img alt="Home Audio category" src="screenshots/audio-category.png" width="32%">
-  <img alt="Native music player" src="screenshots/music-player.png" width="32%">
-  <img alt="HyperGlass, solid-color, and image background settings" src="screenshots/app-background-settings.jpg" width="32%">
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="33%"><img alt="Home with Storage Overview, categories, and Recent Files" src="screenshots/home-storage-overview.jpg" width="100%"><br><sub>Home</sub></td>
+    <td align="center" valign="top" width="33%"><img alt="Disk Map with folder blocks, totals, and drill-down list" src="screenshots/disk-map.jpg" width="100%"><br><sub>Disk Map</sub></td>
+    <td align="center" valign="top" width="33%"><img alt="Storage browser with search, filters, and file list" src="screenshots/storage-browser.jpg" width="100%"><br><sub>Storage browser</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><img alt="Archive preview with contents and extraction actions" src="screenshots/archive-preview.jpg" width="100%"><br><sub>Archive preview</sub></td>
+    <td align="center" valign="top" width="33%"><img alt="Bookmarked files in a separate scrollable screen" src="screenshots/bookmarked-files.jpg" width="100%"><br><sub>Bookmarked files</sub></td>
+    <td align="center" valign="top" width="33%"><img alt="Recent Files list with file types and dates" src="screenshots/recent-files.jpg" width="100%"><br><sub>Recent files</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><img alt="Music player seek, playback, volume, speed, and track controls" src="screenshots/music-player-controls.jpg" width="100%"><br><sub>Music player</sub></td>
+    <td align="center" valign="top" width="33%"><img alt="Native video preview screen" src="screenshots/video-preview.jpg" width="100%"><br><sub>Video preview</sub></td>
+    <td align="center" valign="top" width="33%"><img alt="Native image viewer with metadata and actions" src="screenshots/image-viewer.jpg" width="100%"><br><sub>Image viewer</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><img alt="Home Audio category" src="screenshots/audio-category.png" width="100%"><br><sub>Audio category</sub></td>
+    <td align="center" valign="top" width="33%"><img alt="Native music player" src="screenshots/music-player.png" width="100%"><br><sub>Now playing</sub></td>
+    <td align="center" valign="top" width="33%"><img alt="HyperGlass, solid-color, and image background settings" src="screenshots/app-background-settings.jpg" width="100%"><br><sub>Background settings</sub></td>
+  </tr>
+</table>
 <p align="center">
-  <img alt="Background playback notification with pause and resume controls" src="screenshots/background-notification.png" width="49%">
+  <img alt="Background playback notification with pause and resume controls" src="screenshots/background-notification.png" width="66%"><br>
+  <sub>Background playback notification</sub>
 </p>
 
 Download the latest build from the
